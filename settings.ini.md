@@ -63,6 +63,7 @@ mic_index = -1
 # если время отклика TTS большое, паузы между сигналами и фразой могут напрягать.
 optimistic_nonblock_tts = 1
 
+
 [mpd]
 # Подключается к mpd-серверу и управляет им.
 # Будут работать play: и pause: пришедшие от MajorDoMo.
@@ -75,6 +76,7 @@ port = 6600
 
 # Если при активации поставили mpd на паузу, через сколько секунд снять.
 wait = 13
+
 
 [log]
 # Задает уровень логгирования в файл. Возможные значения: debug, info, warn, error, crit.
@@ -89,6 +91,7 @@ method = 3
 # Путь к файлу с логом. Убедитесь что терминала есть права на запись.
 file = /var/log/mdmterminal.log
 
+
 [yandex]
 # Та самая Алиса, самый приятный TTS.
 # Ключи для синтеза\распознавания. Можно использовать разные. Без ключа яндекс не работает.
@@ -101,6 +104,7 @@ emotion = good
 
 # Голос. Женские: jane, oksana, alyss, omazh. Мужские: zahar, ermil.
 speaker = alyss
+
 
 [rhvoice-rest]
 # RHVoice TTS запущенный в виде веб-сервиса. https://github.com/Aculeasis/rhvoice-rest
@@ -126,6 +130,7 @@ speaker = anna
 # Аналогичен rhvoice-rest
 speaker = anna
 
+
 [pocketsphinx-rest]
 # PocketSphinx STT запущенный в виде веб-сервиса.
 # https://github.com/Aculeasis/pocketsphinx-rest
@@ -134,6 +139,7 @@ speaker = anna
 
 # Адрес и порт сервера.
 server = http://127.0.0.1:8085
+
 
 [cache]
 # Приоритет при поиске в кэше.
@@ -149,6 +155,7 @@ tts_priority = yandex
 # что немного быстрее.
 # Если вы используете rhvoice-rest лучше всего отключить кэш.
 tts_size = 100
+
 
 [google]
 # У google нет настроек
