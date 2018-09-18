@@ -99,7 +99,7 @@ file = /var/log/mdmterminal.log
 apikeytts = 
 apikeystt =
 
-Эмоциональная окраска голоса. Доступно: good, neutral, evil.
+# Эмоциональная окраска голоса. Доступно: good, neutral, evil.
 emotion = good
 
 # Голос. Женские: jane, oksana, alyss, omazh. Мужские: zahar, ermil.
