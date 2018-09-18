@@ -126,6 +126,8 @@ speaker = anna
 # RHVoice TTS, получающий поток от RHVoice-test. Для работы с кэшем еще нужен lame.
 # Библиотека загружается и инициализируется для каждой фразы, это очень медленно.
 # Отклик на апельсинке ~2.2 сек, очень долго.
+# Проверка:
+# echo 'This is fine' | RHVoice-test -p slt -o - | lame -thv --silent - | mpg123 -q -
 
 # Аналогичен rhvoice-rest
 speaker = anna
