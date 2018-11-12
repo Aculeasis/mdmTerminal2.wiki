@@ -61,3 +61,23 @@ password = <pass>
 - **Компиляция ключевых фраз**: `snowboy`.
 
 ## Примеры
+Все что связано с Google работает через `proxy2`, с Yandex через `proxy3`, все остальное напрямую (`proxy` не используется):
+```
+[proxy]
+enable = 0
+google = 2
+yandex = 3
+proxy = socks5h://127.0.0.1:9050
+proxy2 = http://127.0.0.1:8118
+proxy3 = socks5://127.0.0.1:1080
+```
+Все что связано с Yandex работает через `proxy2`, получения ключей для Yandex и TTS Google работает напрямую, все остальное через `proxy`:
+```
+[proxy]
+enable = 1
+yandex = 2
+yandex_token = 0
+google_token = 0
+proxy = socks5h://127.0.0.1:9050
+proxy2 = http://127.0.0.1:8118
+```
