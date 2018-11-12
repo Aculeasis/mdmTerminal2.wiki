@@ -61,6 +61,14 @@ password = <pass>
 - **Компиляция ключевых фраз**: `snowboy`.
 
 ## Примеры
+Через прокси работает только rhvoice-rest:
+```
+[proxy]
+enable = 0
+monkey_patching = 1
+proxy = socks5h://127.0.0.1:9050
+rhvoice-rest = 1
+```
 Все что связано с Google работает через `proxy2`, с Yandex через `proxy3`, все остальное напрямую (`proxy` не используется):
 ```
 [proxy]
@@ -71,7 +79,7 @@ proxy = socks5h://127.0.0.1:9050
 proxy2 = http://127.0.0.1:8118
 proxy3 = socks5://127.0.0.1:1080
 ```
-Все что связано с Yandex работает через `proxy2`, получения ключей для Yandex и TTS Google работает напрямую, все остальное через `proxy`:
+Все что связано с Yandex работает через `proxy2`, получение ключей для Yandex и TTS Google работает напрямую, все остальное через `proxy`:
 ```
 [proxy]
 enable = 1
