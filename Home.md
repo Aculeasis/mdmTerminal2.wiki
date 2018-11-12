@@ -1,1 +1,3 @@
-Welcome to the mdmTerminal2 wiki!
+[Все настройки](settings.ini)
+
+[Настройка прокси](proxy)
