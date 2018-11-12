@@ -189,6 +189,12 @@ tts_size = 100
 
 # model2.pmdl = привет алиса
 
+# Подробнее о настройках прокси https://github.com/Aculeasis/mdmTerminal2/wiki/proxy
+[proxy]
+enable = 0
+monkey_patching = 1
+proxy = socks5h://127.0.0.1:9050
+
 
 [google]
 # У google нет настроек
