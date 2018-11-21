@@ -11,8 +11,7 @@
 
 Для работы режима `sensitivity` должно быть выше (можно начать с 0.7), а у всех моделей должны быть фразы в `settings.ini`. Лучше удалить все модели перед включением и записать новую (только одну).
 
-Следующие опции перестанут иметь значение: `no_hello`, `alarmkwactivated`, `optimistic_nonblock_tts`, `ask_me_again`,
-`blocking_listener`, `energy_threshold`, `phrase_time_limit`.
+Следующие опции перестанут иметь значение для записи при активации: `no_hello`, `alarmkwactivated`, `optimistic_nonblock_tts`, `ask_me_again`, `blocking_listener`, `energy_threshold`, `phrase_time_limit` (но они работают для `ask:` и `voice:`).
 
 Опция `clear_models` будет включена принудительно.
 
