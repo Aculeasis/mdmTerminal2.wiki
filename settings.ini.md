@@ -186,6 +186,13 @@ file = /var/log/mdmterminal.log
 apikeytts = 
 apikeystt =
 
+# Если равно 2 используется новый API от Yandex.Cloud (старый помрет 31.12.18)
+# Вместо старых ключей надо указывать <folderId>:<OAuth> (терминал сам получит IAM),
+# о том где их взять: https://cloud.yandex.ru/docs/speechkit/concepts/auth
+# https://cloud.yandex.ru/docs/iam/operations/iam-token/create
+# Для работы с облаком используется opus, так что opus-tools должен быть установлен.
+api = 1
+
 # Эмоциональная окраска голоса. Доступно: good, neutral, evil.
 emotion = good
 
