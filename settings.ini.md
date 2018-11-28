@@ -33,6 +33,7 @@ providertts = google
 # Провайдер синтеза речи
 # google - Ключ не нужен, голос так себе.
 # yandex - Может работать без ключа, См. [yandex]
+# aws - Polly от AWS. Нужен аккаунт AWS.
 # rhvoice, rhvoice-rest - "локальные провайдеры". См. соответствующие секции.
 providerstt = google
 
@@ -204,6 +205,20 @@ emotion = good
 
 # Голос. Женские: jane, oksana, alyss, omazh. Мужские: zahar, ermil.
 speaker = alyss
+
+
+[aws]
+# https://aws.amazon.com/ru/polly
+# Для доступа нужен акк AWS, первые 5 миллионов символов за 12 месяцев бесплатно.
+# Для русского доступны Tatyana и Maxim
+speaker = Tatyana
+
+# Данные IAM, для работы достаточно прав на "polly:SynthesizeSpeech" 
+access_key_id =
+secret_access_key =
+
+# Регион AWS
+region = eu-central-1
 
 
 [rhvoice-rest]
