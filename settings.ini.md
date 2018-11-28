@@ -221,6 +221,11 @@ secret_access_key =
 # Регион AWS
 region = eu-central-1
 
+# Использовать AWS SDK (boto3) для коммуникации вместо нативной реализации.
+# Polly будет отвечать на 200-300 ms быстрее, а прокси для aws перестанет работать.
+# boto3 должен быть установлен:
+# mdmTerminal2/env/bin/python -m pip install boto3
+boto3 = 0
 
 [rhvoice-rest]
 # RHVoice TTS запущенный в виде веб-сервиса. https://github.com/Aculeasis/rhvoice-rest
