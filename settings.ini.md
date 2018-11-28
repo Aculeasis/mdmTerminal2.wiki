@@ -27,13 +27,13 @@
 # google - Ключ не нужен, хорошо распознает речь.
 # wit.ai, microsoft - нужен ключ, не тестировались
 # yandex - Может работать без ключа, откликается быстрее гугла.
+# aws - Polly от AWS. Нужен аккаунт AWS.
 # pocketsphinx-rest - "локальный провайдер". См. [pocketsphinx-rest]
 providertts = google
 
 # Провайдер синтеза речи
 # google - Ключ не нужен, голос так себе.
 # yandex - Может работать без ключа, См. [yandex]
-# aws - Polly от AWS. Нужен аккаунт AWS.
 # rhvoice, rhvoice-rest - "локальные провайдеры". См. соответствующие секции.
 providerstt = google
 
