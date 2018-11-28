@@ -50,6 +50,7 @@ password = <pass>
 
 - **TTS google**: `google_tts`, `google`.
 - **TTS yandex**: `yandex_tts`, `yandex`.
+- **TTS aws**: `aws`.
 - **TTS rhvoice-rest**: `rhvoice-rest`.
 - **STT google**: `google_stt`, `google`.
 - **STT yandex**: `yandex_stt`, `yandex`.
