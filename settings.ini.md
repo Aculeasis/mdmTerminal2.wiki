@@ -227,6 +227,7 @@ region = eu-central-1
 # mdmTerminal2/env/bin/python -m pip install boto3
 boto3 = 0
 
+
 [rhvoice-rest]
 # RHVoice TTS запущенный в виде веб-сервиса. https://github.com/Aculeasis/rhvoice-rest
 # Голос лучше чем у гугла.
