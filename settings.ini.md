@@ -158,10 +158,7 @@ username =
 password =
 
 # Если объект и метод задан будет отправлять уведомления через API
-# status - статус уведомления. Например start_record - начало записи голоса,
-# stop_record - окончание записи голоса.
-# uptime - аптайм терминала
-# terminal, username - если заданы.
+# Подробнее https://github.com/Aculeasis/mdmTerminal2/wiki/callback
 object_name = 
 object_method = 
 
