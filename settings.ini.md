@@ -228,7 +228,6 @@ file = /var/log/mdmterminal.log
 
 
 [yandex]
-# Та самая Алиса, самый приятный TTS.
 # Ключи для синтеза\распознавания. Можно использовать разные.
 # Если ключ не указан, он будет взят с https://translate.yandex.ru, пока это работает.
 # Ключ дают бесплатно, на месяц, https://tech.yandex.ru/speechkit/cloud/
@@ -239,7 +238,7 @@ apikeystt =
 # Вместо старых ключей надо указывать <folderId>:<OAuth> (терминал сам получит IAM),
 # о том где их взять: https://cloud.yandex.ru/docs/speechkit/concepts/auth
 # https://cloud.yandex.ru/docs/iam/operations/iam-token/create
-# Для работы с облаком используется opus, так что opus-tools должен быть установлен.
+# Для работы с аудио используется opus, так что opus-tools должен быть установлен.
 api = 1
 
 # Эмоциональная окраска голоса. Доступно: good, neutral, evil.
