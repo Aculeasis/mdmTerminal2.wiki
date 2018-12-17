@@ -49,16 +49,19 @@ password = <pass>
 
 - **TTS google**: `google_tts`, `google`.
 - **TTS yandex**: `yandex_tts`, `yandex`.
+- **TTS azure**: `azure_tts`, `azure`.
 - **TTS aws**: `aws`.
 - **TTS rhvoice-rest**: `rhvoice-rest`.
 - **STT google**: `google_stt`, `google`.
 - **STT yandex**: `yandex_stt`, `yandex`.
+- **STT azure**: `azure_stt`, `azure`.
 - **STT pocketsphinx-rest**: `pocketsphinx-rest`.
 - **STT wit.ai**: `wit.ai`.
 - **STT microsoft**: `microsoft`.
 - **Получение токена для TTS google**: `google_token`, `google_tts`, `google`.
 - **Получение ключа для yandex**: `yandex_token`, `yandex`.
 - **Компиляция ключевых фраз**: `snowboy`.
+- **Авторизация на Azure**: `azure_token`, `azure`.
 
 ## Примеры
 Через прокси работает только rhvoice-rest:
