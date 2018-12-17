@@ -40,8 +40,9 @@
 
 # Провайдер синтеза речи
 # google - Ключ не нужен, голос так себе.
-# yandex - Может работать без ключа, См. [yandex]
+# yandex - Может работать без ключа, cм. [yandex]
 # aws - Polly от AWS. Нужен аккаунт AWS.
+# azure - MS Azure, см. [azure]
 # rhvoice, rhvoice-rest - "локальные провайдеры". См. соответствующие секции.
 providertts = google
 
@@ -49,6 +50,7 @@ providertts = google
 # google - Ключ не нужен, хорошо распознает речь.
 # wit.ai, microsoft - нужен ключ, не тестировались
 # yandex - Может работать без ключа, откликается быстрее гугла.
+# azure - MS Azure, см. [azure]
 # pocketsphinx-rest - "локальный провайдер". См. [pocketsphinx-rest]
 providerstt = google
 
@@ -271,6 +273,25 @@ region = eu-central-1
 # boto3 должен быть установлен:
 # mdmTerminal2/env/bin/python -m pip install boto3
 boto3 = off
+
+
+[azure]
+# MS Azure, позволяет распознавать и синтезировать речь
+# Распознает плохо
+
+# Русские голоса (без кавычек):
+# 'EkaterinaRUS'; 'Irina, Apollo'; 'Pavel, Apollo'
+speaker = EkaterinaRUS
+
+# Регион, с триальными ключами это первое слово в ссылке, например:
+# Endpoint: https://westus.api.cognitive.microsoft.com/sts/v1.0
+region = westus
+
+# Ключи для синтеза\распознавания (32 символа), можно использовать один
+# Триальные ключи на 30 дней можно получить по ссылке:
+# https://azure.microsoft.com/en-us/try/cognitive-services/?apiSlug=speech-services#speech
+apikeytts = 
+apikeystt =
 
 
 [rhvoice-rest]
