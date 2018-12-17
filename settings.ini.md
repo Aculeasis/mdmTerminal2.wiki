@@ -257,8 +257,8 @@ speaker = alyss
 
 [aws]
 # https://aws.amazon.com/ru/polly
-# Для доступа нужен акк AWS, первые 5 миллионов символов в месяц первые 12 месяцев бесплатно.
-# Для русского доступны Tatyana и Maxim
+# Для доступа нужен акк AWS, первые 5 миллионов символов в месяц первые 12 месяцев бесплатно
+# для русского доступны Tatyana и Maxim
 speaker = Tatyana
 
 # Данные IAM, для работы достаточно прав на "polly:SynthesizeSpeech" 
@@ -276,9 +276,8 @@ boto3 = off
 
 
 [azure]
-# MS Azure, позволяет распознавать и синтезировать речь
-# Распознает плохо
-
+# MS Azure, позволяет распознавать и синтезировать речь.
+# Распознает плохо.
 # Русские голоса (без кавычек):
 # 'EkaterinaRUS'; 'Irina, Apollo'; 'Pavel, Apollo'
 speaker = EkaterinaRUS
@@ -290,7 +289,7 @@ region = westus
 # Ключи для синтеза\распознавания (32 символа), можно использовать один
 # Триальные ключи на 30 дней можно получить по ссылке:
 # https://azure.microsoft.com/en-us/try/cognitive-services/?apiSlug=speech-services#speech
-apikeytts = 
+apikeytts =
 apikeystt =
 
 
