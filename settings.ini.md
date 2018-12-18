@@ -373,6 +373,7 @@ allow =
 # Имя пользователя обладает приоритетом над [majordomo] username
 # model2.pmdl = vasyapupkin
 
+
 [proxy]
 # Подробнее о настройках прокси https://github.com/Aculeasis/mdmTerminal2/wiki/proxy
 enable = 0
