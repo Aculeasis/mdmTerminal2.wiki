@@ -142,6 +142,11 @@ stream_recognition = off
 # увеличивают нагрзуку на CPU.
 vad_mode = snowboy
 
+# Позволяет выбрать другой детектор для chrome_mode, значения аналогичны vad_mode,
+# пустое значение - детектор из vad_mode.
+# Например, `vad_mode = energy, vad_chrome = snowboy` нравится мне больше.
+vad_chrome = 
+
 # Чувствительность VAD, только для amp и webrtc. 0...3.
 vad_lvl = 0
 
