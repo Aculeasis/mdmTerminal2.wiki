@@ -19,7 +19,8 @@
 - **settings**: Переопределена `MDM VoiceAssistant API`
 - **home, url, rtsp, run**: Не поддерживаются.
 
-# MDM VoiceAssistant API (собственные команды терминала)
+# MDM VoiceAssistant API
+Cобственные команды терминала.
 ## Односторонний обмен
 TODO
 ## Двухсторонний обмен
