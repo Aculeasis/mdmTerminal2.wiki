@@ -7,3 +7,5 @@
 [Модули](modules)
 
 [Отправка уведомлений на сервер MajorDoMo](callback)
+
+[Черновик API](API-(draft))
