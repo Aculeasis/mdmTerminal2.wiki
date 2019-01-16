@@ -9,3 +9,5 @@
 [Отправка уведомлений на сервер MajorDoMo](callback)
 
 [Черновик API](API-(draft))
+
+[Плагины](plugins)
