@@ -461,6 +461,15 @@ line_out = Line Out
 
 
 [noise_suppression]
+# Включает алгоритмы обработки аудио встроенные в Snowboy (NS, AGC etc.).
+# Опция никак не зависит от `enable` и других настроек секции.
+# Работает только для snowboy (детектор ключевых слов и vad_mode = snowboy),
+# также увеличивает потребление CPU.
+# Рекомендуется включить для некоторых универсальных (.umdl) моделей.
+# Крайне не рекомендуется включать вместе с APM.
+# https://github.com/Kitt-AI/snowboy/blob/master/include/snowboy-detect.h#L126
+snowboy_apply_frontend = off
+
 # Включает APM. Удаление шума будет работать всегда, остальное надо включить.
 # Нагрзука на CPU будет выше - 3% -> 9%
 enable = off
