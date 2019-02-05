@@ -298,6 +298,7 @@ grpc = off
 [aws]
 # https://aws.amazon.com/ru/polly
 # Для доступа нужен акк AWS, первые 5 миллионов символов в месяц первые 12 месяцев бесплатно
+
 # для русского доступны Tatyana и Maxim
 speaker = Tatyana
 
@@ -318,6 +319,7 @@ boto3 = off
 [azure]
 # MS Azure, позволяет распознавать и синтезировать речь.
 # Распознает плохо.
+
 # Русские голоса (без кавычек):
 # 'EkaterinaRUS'; 'Irina, Apollo'; 'Pavel, Apollo'
 speaker = EkaterinaRUS
