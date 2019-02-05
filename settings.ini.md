@@ -286,6 +286,14 @@ speaker = alyss
 # Скорость (темп) речи. От 0.1 до 3.0, 1.0 - средняя скорость человеческой речи.
 speed = 1.0
 
+# Использовать gRPC вместо унылого HTTP REST API.
+# Потоковое распознавание речи будет происходить намного быстрее,
+# а с `stream_recognition = on` Yandex сможет сам находить окончание фраз.
+# Работает только с Yandex.Cloud (`api = 2`).
+# Для поддержки gRPC нужно вручную установить пакеты:
+# mdmTerminal2/env/bin/python -m pip install grpcio protobuf
+grpc = off
+
 
 [aws]
 # https://aws.amazon.com/ru/polly
