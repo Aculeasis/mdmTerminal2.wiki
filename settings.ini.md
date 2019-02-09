@@ -22,7 +22,7 @@
 [settings]
 # 'apikeytts' и 'apikeystt' теперь хранятся не в settings, а в секциях провайдеров
 # У каждого провайдера свои 'apikeytts' и 'apikeystt'.
-# 'linkedroom' и 'ip_server' переехали в [majordomo], 'ip_server' переименован в 'ip'.
+# 'ip_server' переименован в [majordomo] ip.
 # Если терминал найдет их в settings, то сам перенес в нужную секцию.
 
 # Провайдер синтеза речи
@@ -171,9 +171,6 @@ energy_dynamic = on
 silent_multiplier = 1.0
 
 [majordomo]
-# Не используется.
-linkedroom =
-
 # IP сервера majordomo, нужен для отправки команд.
 # Пока он не задан терминал будет проговаривать свой IP при старте.
 ip = 192.168.1.197
