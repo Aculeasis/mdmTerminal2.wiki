@@ -4,6 +4,7 @@
 - [Фразы с forismatic.com](https://github.com/Aculeasis/mdmt2-forismatic/tree/def)
 - [Интеграция с Google Assistant](https://github.com/Aculeasis/mdmt2-google-assistant)
 - [STT через Google Assistant](https://github.com/Aculeasis/mdmt2-google-assistant-stt) (высокая скорость распознавания)
+- [Веб-интерфейс для доступа к настройкам терминала](https://github.com/Aculeasis/mdmt2-web-config)
 
 # Документация
 - [Пример плагина с комментариями](https://github.com/Aculeasis/mdmt2-forismatic)
