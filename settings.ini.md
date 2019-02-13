@@ -219,12 +219,17 @@ microphone = mic
 control = on
 
 # Тип плеера, к которому подключается терминал. Доступно:
-# - mpd: Music Player Daemon
+# - mpd: Music Player Daemon (port 6600)
+# - lms: Logitech Media Server (port 9090)
 type = mpd
 
-# ip и порт сервера
+# ip и порт сервера.
 ip = 127.0.0.1
 port = 6600
+
+# Логин и пароль для аутентификации.
+username = 
+password =
 
 # Поставит на паузу по: voice_activate, start_record или start_talking.
 # Снимет по stop_talking и stop_record.
@@ -239,6 +244,11 @@ quieter = 0
 # Задержка перед снятием с автопаузы, в секундах.
 wait_resume = 5
 
+# Для LMS.
+# Терминал подключится к первому плееру при совпадении с name, id или ip.
+# Иначе, к первому плееру с тем же ip что и у терминала.
+# Иначе, к первому попавшемуся плеер.
+lms_player = 
 
 [log]
 # Задает уровень логирования в файл. Возможные значения: debug, info, warn, error, crit.
