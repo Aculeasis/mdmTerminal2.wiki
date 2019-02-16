@@ -5,6 +5,7 @@
 - [Интеграция с Google Assistant](https://github.com/Aculeasis/mdmt2-google-assistant)
 - [STT через Google Assistant](https://github.com/Aculeasis/mdmt2-google-assistant-stt) (высокая скорость распознавания)
 - [Веб-интерфейс для доступа к настройкам терминала](https://github.com/Aculeasis/mdmt2-web-config)
+- [Автообновление плагинов](https://github.com/Aculeasis/mdmt2-plugin-updater)
 
 # Документация
 - [Пример плагина с комментариями](https://github.com/Aculeasis/mdmt2-forismatic)
