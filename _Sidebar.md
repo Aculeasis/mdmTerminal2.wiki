@@ -1,1 +1,10 @@
-[Home]()
+- [Home]()
+- [settings](settings.ini)
+- [phrases](phrases.json)
+- [Plugins](plugins)
+- [Modules](modules)
+- [Proxy](proxy)
+- API:
+  - [MJD callbacks](callback)
+  - [Socket API (Draft)](API-(draft))
+    - [duplex mode](duplex-mode)
