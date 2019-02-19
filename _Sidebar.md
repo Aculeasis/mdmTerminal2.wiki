@@ -1,4 +1,3 @@
-- [Home]()
 - [settings](settings.ini)
 - [phrases](phrases.json)
 - [Plugins](plugins)
