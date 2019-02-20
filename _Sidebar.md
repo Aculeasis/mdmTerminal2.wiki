@@ -3,7 +3,7 @@
 - [Modules](modules)
 - [Proxy](proxy)
 - [Phrases](phrases.json)
-- API:
+- **API**
   - [MJD callbacks](callback)
   - [Socket API (Draft)](API-(draft))
     - [duplex mode](duplex-mode)
