@@ -1,8 +1,8 @@
 - [Settings](settings.ini)
-- [Phrases](phrases.json)
 - [Plugins](plugins)
 - [Modules](modules)
 - [Proxy](proxy)
+- [Phrases](phrases.json)
 - API:
   - [MJD callbacks](callback)
   - [Socket API (Draft)](API-(draft))
