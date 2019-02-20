@@ -1,5 +1,5 @@
-- [settings](settings.ini)
-- [phrases](phrases.json)
+- [Settings](settings.ini)
+- [Phrases](phrases.json)
 - [Plugins](plugins)
 - [Modules](modules)
 - [Proxy](proxy)
