@@ -27,7 +27,7 @@
 
 # Провайдер синтеза речи
 # google - Ключ не нужен, голос так себе.
-# yandex - Может работать без ключа, cм. [yandex]
+# yandex - cм. [yandex]
 # aws - Polly от AWS. Нужен аккаунт AWS.
 # azure - MS Azure, см. [azure]
 # rhvoice, rhvoice-rest - "локальные провайдеры". См. соответствующие секции.
@@ -35,8 +35,9 @@ providertts = google
 
 # Провайдер распознавания речи.
 # google - Ключ не нужен, хорошо распознает речь.
-# wit.ai, microsoft - нужен ключ, не тестировались
-# yandex - Может работать без ключа, откликается быстрее гугла.
+# wit.ai - нужен ключ.
+# microsoft - нужен ключ, не тестировалось.
+# yandex - см. [yandex]
 # azure - MS Azure, см. [azure]
 # pocketsphinx-rest - "локальный провайдер". См. [pocketsphinx-rest]
 providerstt = google
@@ -300,12 +301,11 @@ file = /var/log/mdmterminal.log
 
 [yandex]
 # Ключи для синтеза\распознавания. Можно использовать разные.
-# Если ключ не указан, он будет взят с https://translate.yandex.ru, пока это работает.
-# Ключ дают бесплатно, на месяц, https://tech.yandex.ru/speechkit/cloud/
+# Если ключ не указан, он будет взят с https://translate.yandex.ru, возможно это работает.
 apikeytts = 
 apikeystt =
 
-# Если равно 2 используется новый API от Yandex.Cloud (старый помрет 31.12.18)
+# Если равно 2 используется новый API от Yandex.Cloud
 # Вместо старых ключей надо указывать <folderId>:<OAuth> (терминал сам получит IAM),
 # о том где их взять: https://cloud.yandex.ru/docs/speechkit/concepts/auth
 # https://cloud.yandex.ru/docs/iam/operations/iam-token/create
