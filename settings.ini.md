@@ -187,8 +187,9 @@ no_listen_music = off
 ip = 192.168.1.197
 
 # Если задан, терминал будет подключаться по указанному адресу в duplex mode.
-# Формат строго <ip>:<port>
-# outgoing_socket = 127.0.0.1:7575
+# Формат строго <proto>:<ip>:<port>
+# Поддерживается proto - tcp, tls, ws и wss (TCP, TLS, WebSocket и WebSocketSecure).
+# outgoing_socket = tcp:127.0.0.1:7575
 # Несовместимо с MajorDoMo.
 outgoing_socket = 
 
