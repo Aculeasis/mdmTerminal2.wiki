@@ -6,7 +6,7 @@
 - **Разделение строк через CRLF**. В таком режиме терминал может получать много команд за сессию, в таком же режиме терминал присылает данные клиенту, при получении пустой строки терминал закроет соединение. Можно использовать telnet для связи.
 - **[WebSocket](https://ru.wikipedia.org/wiki/WebSocket)**. Добавлять CRLF не нужно, только текст. Требует аутентификации - первой командой нужно отправить токен, который хранится в [system] ws_token (по умолчанию это `token_is_unset`).
 Если токены не совпадают или ws_token пустой, терминал пришлет сообщение (в ansi color) и закроет сокет.
- Пример на [JS](https://github.com/Aculeasis/simple-websocket-server/blob/master/SimpleWebSocketServer/websocket.html).
+ Пример на [JS](https://github.com/Aculeasis/simple-websocket-server/blob/master/SimpleWebSocketServer/websocket.html). Терминал не передает токен при исходящем соединении.
 
 # MajorDroid API
 Стандартные команды для терминалов мажордомо:
