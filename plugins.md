@@ -7,6 +7,7 @@
 - [Веб-интерфейс для доступа к настройкам терминала](https://github.com/Aculeasis/mdmt2-web-config)
 - [Автообновление плагинов](https://github.com/Aculeasis/mdmt2-plugin-updater)
 - [Управление светодиодами через GPIO](https://github.com/Flokss/mdmt2-gpio)
+- [Управление светодиодной лентой на чипах ws2812](https://github.com/Flokss/mdmt2-ws2812)
 
 # Документация
 - [Пример плагина с комментариями](https://github.com/Aculeasis/mdmt2-forismatic)
