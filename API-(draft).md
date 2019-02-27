@@ -9,7 +9,7 @@
  Пример на [JS](https://github.com/Aculeasis/simple-websocket-server/blob/master/SimpleWebSocketServer/websocket.html). Терминал не передает токен при исходящем соединении.
 
 # Команды
-Большиниство команд доступны только после [авторизации](authorization).
+Большинство команд доступны только после [авторизации](authorization).
 ## MajorDroid API
 Стандартные команды для терминалов мажордомо:
 - **hi**: см. **voice**.
@@ -49,7 +49,7 @@
 - **ping(:data)**: Вернет `pong` или `pong:data` на `ping:data`.
 - **info(:cmd)**: Вернет [`<информацию о команде>`](#информация-о-команде) `cmd`.
 - **upgrade duplex**: Переключает сокет в [специальный режим](duplex-mode) для двухстороннего обмена сообщениями.
-- **authorization:<hash>**: [Авторизация](authorization), повышает привелегии текущего подключения.
+- **authorization:<hash>**: [Авторизация](authorization), повышает привилегии текущего подключения.
 - **deauthorization**: Отменяет авторизацию для текущего подключения.
 
 #### remote_log
