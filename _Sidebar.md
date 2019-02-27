@@ -7,3 +7,4 @@
   - [MJD callbacks](callback)
   - [Socket API (Draft)](API-(draft))
     - [duplex mode](duplex-mode)
+    - [authorization](authorization)
