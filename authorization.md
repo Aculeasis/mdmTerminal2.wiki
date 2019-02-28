@@ -2,27 +2,27 @@
 
 На попытку выполнить команду без авторизации, терминал пришлет сообщение об ошибки с кодом относящимся к команде `authorization`. Например: 
 ```
-send -> ping
-recv <- {"code": 4210, "cmd": "ping", "msg": "forbidden: authorization is necessary"}
-send -> list_models
-recv <- {"code": 4210, "cmd": "list_models", "msg": "forbidden: authorization is necessary"}
+send -> {"method": "ping", "params": ["1551338760.8188732"], "id": "pong"}
+recv <- {"error": {"code": 4210, "message": "forbidden: authorization is necessary"}, "id": "pong"}
+send -> {"method": "list_models", "id": 27}
+recv <- {"error": {"code": 4210, "message": "forbidden: authorization is necessary"}, "id": 27}
 ```
 
 ## Исключения
 Выполнение данных команд не требует авторизации (пока): `authorization`, `hi`, `voice`, `play`, `pause`, `tts`, `ask`, `settings`, `volume`, `volume_q`, `rec`, `remote_log`.
 
 ## Авторизация
-Авторизация выполняется командой `authorization:<hash>`, где `<hash>` - результат хеширования `[smarthome] token` sha3 512 в формате hexdigest.
+Авторизация выполняется командой `{"method": "authorization", "params": ["<hash>"], "id": "any"}`, где `<hash>` - результат хеширования `[smarthome] token` sha3 512 в формате hexdigest.
 
 Если `[smarthome] token` не задан, то терминал не будет проверять хеш и выполнение `authorization` будет всегда успешным. При исходящем подключении терминал использует хеш полученный случайным образом.
 
 В ответ терминал пришлет результат выполнения команды - с кодом 0 в случае успеха или с кодом ошибки если хеши не совпали:
-- **Успех**: `{"msg": "authorized", "cmd": "authorization", "code": 0}`.
-- **Неудача**: `{"code": 4211, "cmd": "authorization", "msg": "forbidden: wrong hash"}`.
+- **Успех**: `{"result": "authorized", "id": "any"}`.
+- **Неудача**: `{"error": {"code": 4211, "message": "forbidden: wrong hash"}, "id": "any"}`.
 
 Если вы не планируете читать ответ от терминала и хотите выполнить всего одну команду, то допустимо передать ее сразу за авторизацией и закрыть соединение не читая результат. Но, если хеши не совпадут команда не выполнится, а вы об этом не узнаете.
 
-**Важно**: При установке исходящего соединения терминал будет ожидать результат и проверять `cmd` и `code`. Он не начнет передачу команд до получения положительного результата (например, `{"cmd": "authorization", "code": 0}`).
+**Важно**: При установке исходящего соединения терминал будет ожидать результат и проверять `id` и `result`. Он не начнет передачу команд до получения положительного результата.
 
 Пример получения хеша на Python3:
 ``` python
