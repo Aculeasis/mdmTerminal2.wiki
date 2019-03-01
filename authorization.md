@@ -9,14 +9,16 @@ recv <- {"error": {"code": 4210, "message": "forbidden: authorization is necessa
 ```
 
 ## Исключения
-Выполнение данных команд не требует авторизации (пока): `authorization`, `hi`, `voice`, `play`, `pause`, `tts`, `ask`, `settings`, `volume`, `volume_q`, `rec`, `remote_log`.
+Выполнение данных команд не требует авторизации (пока): `authorization`, `hi`, `voice`, `play`, `pause`, `tts`, `ask`, `settings`, `volume`, `volume_q`, `music_volume`, `music_volume_q`, `rec`, `remote_log`.
 
 ## Авторизация
-Авторизация выполняется командой `{"method": "authorization", "params": ["<hash>"], "id": "any"}`, где `<hash>` - результат хеширования `[smarthome] token` sha3 512 в формате hexdigest.
+- `{"method": "authorization", "params": ["<hash>"], "id": "any"}`.
+    
+    Где `<hash>` - результат хеширования `[smarthome] token` sha3 512 в формате hexdigest.
 
-Если `[smarthome] token` не задан, то терминал не будет проверять хеш и выполнение `authorization` будет всегда успешным. При исходящем подключении терминал использует хеш полученный случайным образом.
+    Если `[smarthome] token` не задан, то терминал не будет проверять хеш и выполнение `authorization` будет всегда успешным. А при исходящем подключении использует хеш полученный случайным образом.
 
-В ответ терминал пришлет результат выполнения команды - с кодом 0 в случае успеха или с кодом ошибки если хеши не совпали:
+В ответ терминал пришлет результат выполнения команды или ошибку, если хеши не совпали:
 - **Успех**: `{"result": "authorized", "id": "any"}`.
 - **Неудача**: `{"error": {"code": 4211, "message": "forbidden: wrong hash"}, "id": "any"}`.
 
