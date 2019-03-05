@@ -14,7 +14,7 @@ recv <- {"error": {"code": 4210, "message": "forbidden: authorization is necessa
 ## Авторизация
 - `{"method": "authorization", "params": ["<hash>"], "id": "any"}`.
     
-    Где `<hash>` - результат хеширования `[smarthome] token` sha3 512 в формате hexdigest.
+    Где `<hash>` - результат хеширования `[smarthome] token` sha512 в формате hexdigest.
 
     Если `[smarthome] token` не задан, то терминал не будет проверять хеш и выполнение `authorization` будет всегда успешным. А при исходящем подключении использует хеш полученный случайным образом.
 
@@ -29,5 +29,5 @@ recv <- {"error": {"code": 4210, "message": "forbidden: authorization is necessa
 import hashlib
 
 token = 'secret token'
-hash_ = hashlib.sha3_512(token.encode()).hexdigest()
+hash_ = hashlib.sha512(token.encode()).hexdigest()
 ```
