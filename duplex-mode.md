@@ -54,5 +54,7 @@ disable_server = off
 - Для **api**: Все параметры и их значения полностью соответствуют [параметрам передаваемым при вызове API](callback#Параметры-передаваемые-с-вызовом)
 
 ## Примеры
-- [Сервер принимающий подключения от терминала](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/server_tester.py)
+- Сервер принимающий подключение от терминала: 
+[Python](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/server_tester.py),
+[Go](https://github.com/Aculeasis/mdmt2-server-tester).
 - [Клиент подключающийся к терминалу](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/tester.py) (команда `duplex`)
