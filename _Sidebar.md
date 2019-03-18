@@ -1,8 +1,12 @@
-- [Settings](settings.ini)
-- [Plugins](plugins)
-- [Modules](modules)
-- [Proxy](proxy)
-- [Phrases](phrases.json)
+- **Setup**
+  - [Settings](settings.ini)
+  - [Plugins](plugins)
+  - [Modules](modules)
+  - [Proxy](proxy)
+  - [Phrases](phrases.json)
+- **Extra**
+  - [Porcupine](porcupine)
+  - [Windows](windows)
 - **API**
   - [MJD callbacks](callback)
   - [Socket API (Draft)](API-(draft))
