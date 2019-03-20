@@ -1,6 +1,6 @@
 ## Настройка окружения
 - Установите последнюю версию [python 3](https://www.python.org/downloads/windows/) и [Git](https://git-scm.com/download/win) из официальных источников.
-- Обновите обновите основные пакеты и установите зависимости из [pip-requirements.txt](https://github.com/Aculeasis/mdmTerminal2/blob/master/Requirements/pip-requirements.txt):
+- Обновите основные пакеты и установите зависимости из [pip-requirements.txt](https://github.com/Aculeasis/mdmTerminal2/blob/master/Requirements/pip-requirements.txt),
   ``` bash
   python3 -m pip install --upgrade pip setuptools wheel
   ```
