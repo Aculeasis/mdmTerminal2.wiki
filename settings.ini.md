@@ -265,6 +265,7 @@ control = on
 # Тип плеера, к которому подключается терминал. Доступно:
 # - mpd: Music Player Daemon (port 6600)
 # - lms: Logitech Media Server (port 9090)
+# - volumio2: Volumio2 (port 80)
 type = mpd
 
 # ip и порт сервера.
