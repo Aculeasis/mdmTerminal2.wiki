@@ -1,78 +1,17 @@
-Терминал поддерживает автоматическое обнаружение через **multicast**. Это позволяет автоматически находить терминалы в локальной сети не зная их IP.
+Терминал поддерживает автоматическое обнаружение через **SSDP** (multicast). Это позволяет автоматически находить терминалы в локальной сети не зная их IP.
 
 ## Обнаружение
-- multicast группа: `239.2.3.1`. Как вариант можно использовать **broadcast** (не рекомендуется).
-- port: `7999`
-- запрос: `mdmt2_recv`
+- multicast группа: `239.255.255.250`. Как вариант можно использовать **broadcast** (не рекомендуется).
+- port: `1900`
 
-Терминал пришлет ответ используя UDP на IP и port с которого был получен запрос.
-
-Ответ: `mdmt2_send\nversion\nuptime` (в качестве разделителя используется `LF`), где:
-- version: Версия терминала.
-- uptime: Время работы терминала, в секундах.
-
-Например:
+Пример коммуникации:
 ```
--> mdmt2_recv
-<- mdmt2_send\n0.12.0\n100500
+-> M-SEARCH * HTTP/1.1\r\nHost:239.255.255.250:1900\r\nST:mdmt2\r\nMan:"ssdp:discover"\r\nMX:1\r\n\r\n
+<- HTTP/1.1 200 OK\r\n'CACHE-CONTROL:max-age=1800\r\nST:mdmt2\r\nEXT:\r\nServer:{server}\r\nLOCATION:{location}\r\n\r\n
 ```
+Отличить терминалы можно по полю `ST:mdmt2`, дополнительная информация:
+ - **{server}**: Содержит версию и аптайм терминала, например `Server:mdmTerminal2 version 0.11.2; uptime 500 seconds`.
+ - **{location}**: Содержит IP (из конфига) и порт терминала (всегда 7999), `LOCATION:192.168.1.200:7999`.
 
 ## Примеры
-### Python 3
-```python3
-#!/usr/bin/env python3
-
-import platform
-import socket
-
-MULTICAST_TTL = 15
-TIMEOUT = 10
-BUFFER_SIZE = 64
-REQUEST_MARK = b'mdmt2_recv'
-RESPONSE_MARK = b'mdmt2_send'
-LF = b'\n'
-
-PLATFORM = platform.system().capitalize()
-
-
-class DiscoveryClient:
-    def __init__(self, ip='', server_port=7999, client_port=9999, group='239.2.3.1', broadcast=False):
-        self._sendto = ('255.255.255.255' if broadcast else group, server_port)
-        self._client = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, socket.IPPROTO_UDP)
-        self._client.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-        if broadcast:
-            self._client.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
-        else:
-            self._client.setsockopt(socket.IPPROTO_IP, socket.IP_MULTICAST_TTL, MULTICAST_TTL)
-        self._client.bind((ip, client_port))
-        self._client.settimeout(TIMEOUT)
-
-    def _request(self):
-        if PLATFORM == 'Windows':
-            self._client.settimeout(0.0)
-            self._client.sendto(REQUEST_MARK, self._sendto)
-            self._client.settimeout(TIMEOUT)
-        else:
-            self._client.sendto(REQUEST_MARK, socket.SOCK_NONBLOCK, self._sendto)
-
-    def run_forever(self):
-        self._request()
-        while True:
-            try:
-                msg, address = self._client.recvfrom(BUFFER_SIZE)
-            except socket.timeout:
-                self._request()
-                continue
-            if msg.startswith(RESPONSE_MARK):
-                msg = msg.rstrip(b'\0').split(LF)
-                try:
-                    msg = 'version: {}; uptime: {} seconds'.format(msg[1].decode(), int(msg[2].decode()))
-                except (ValueError, UnicodeDecodeError, IndexError, TypeError) as e:
-                    msg = 'error parsing {}: {}'.format(repr(msg), e)
-                print('mdmTerminal2 address: {}:{}; {}'.format(*address, msg))
-
-
-if __name__ == '__main__':
-    client = DiscoveryClient()
-    client.run_forever()
-```
+- [Python 3](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/terminals_discovery.py)
