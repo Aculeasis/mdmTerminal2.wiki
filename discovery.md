@@ -11,7 +11,7 @@
 ```
 Отличить терминалы можно по полю `URI:mdmt2`, дополнительная информация:
  - **{server}**: Содержит версию и аптайм терминала, например `Server:mdmTerminal2 version 0.11.2; uptime 500 seconds`.
- - **{location}**: Содержит IP (из конфига) и порт терминала (всегда 7999), `AL:192.168.1.200:7999`.
+ - **{location}**: Содержит IP (из конфига) и порт терминала (всегда `7999`), `AL:192.168.1.200:7999`.
 
 ## Примеры
 - [Python 3](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/terminals_discovery.py)
