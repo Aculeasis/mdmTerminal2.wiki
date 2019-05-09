@@ -22,7 +22,7 @@
 
 При запуске терминал автоматически переключится на Porcupine о чем сообщит в логе:
 ```log
-2019-03-18 02:44:19,864 INFO CFG: Change detector to Porcupine
+2019-03-18 02:44:19,864 INFO CFG: Hotword detection: Porcupine
 ```
 Для возврата на Snowboy достаточно удалить любой из этих файлов или `mdmTerminal2/src/porcupine/` целиком.
 
