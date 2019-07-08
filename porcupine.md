@@ -1,9 +1,12 @@
-## [Porcupine](https://github.com/Picovoice/Porcupine)
+## [Porcupine](https://github.com/Picovoice/Porcupine) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5)]
 Детектор ключевых слов, который может быть использован как альтернатива [Snowboy](https://github.com/Kitt-AI/snowboy). Porcupine не поставляется с терминалом и должен быть установлен самостоятельно.
+
+#### Работа на x86 (i686 etc)
+Начиная с версии 1.6 поддержка x86 прекращена, используйте версию 1.5 (по ссылам [`1.5`] или переключая `tag`).
 
 #### Преимущества
 - Поддерживает [Windows](windows) и i386 системы.
-- Позволяет с помощью [Porcupine Optimizer](https://github.com/Picovoice/Porcupine/tree/master/tools/optimizer) создавать любые универсальные модели (только для x86).
+- Позволяет с помощью [Porcupine Optimizer](https://github.com/Picovoice/Porcupine/tree/master/tools/optimizer) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/tools/optimizer)] создавать любые универсальные модели (только для x86).
 
 #### Недостатки
 - Не поддерживает создание персональных моделей.
@@ -15,8 +18,8 @@
 Если вы изначально планируете использовать Porcupine, то можно не устанавливать Snowboy и игнорировать его ошибки во время установки.
 
 Для переключения со Snowboy на Porcupine, нужно создать директорию `mdmTerminal2/src/porcupine/` и поместить туда 2 файла необходимые для его работы:
-- `libpv_porcupine.{so|dll|dylib}` из [Porcupine/lib/](https://github.com/Picovoice/Porcupine/tree/master/lib) соответствующий ос и архитектуре платформы.
-- `porcupine_params.pv` из [Porcupine/lib/common/](https://github.com/Picovoice/Porcupine/tree/master/lib/common).
+- `libpv_porcupine.{so|dll|dylib}` из [Porcupine/lib/](https://github.com/Picovoice/Porcupine/tree/master/lib) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib)] соответствующий ос и архитектуре платформы.
+- `porcupine_params.pv` из [Porcupine/lib/common/](https://github.com/Picovoice/Porcupine/tree/master/lib/common) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib/common)].
 
   Для использования менее ресурсоемких и точных моделей `Tiny` нужно взять и переименовать `porcupine_tiny_params.pv` (не рекомендуется).
 
@@ -27,10 +30,10 @@
 Для возврата на Snowboy достаточно удалить любой из этих файлов или `mdmTerminal2/src/porcupine/` целиком.
 
 ## Модели
-Готовые модели можно взять из [Porcupine/resources/keyword_files/](https://github.com/Picovoice/Porcupine/tree/master/resources/keyword_files). Модели нужно выбирать в зависимости от платформы.
+Готовые модели можно взять из [Porcupine/resources/keyword_files/](https://github.com/Picovoice/Porcupine/tree/master/resources/keyword_files) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/resources/keyword_files)]. Модели нужно выбирать в зависимости от платформы.
 
 Если вы выбрали `porcupine_tiny_params.pv`, то нужно использовать модели `_tiny.ppn` и наоборот. `Tiny` и `Standart` не совместимы между собой.
-Модели `Standart` под некоторые платформы можно создать с помощью [Porcupine Optimizer](https://github.com/Picovoice/Porcupine/tree/master/tools/optimizer).
+Модели `Standart` под некоторые платформы можно создать с помощью [Porcupine Optimizer](https://github.com/Picovoice/Porcupine/tree/master/tools/optimizer) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/tools/optimizer)].
 
 Также, для работы в `chrome_mode` нужно самостоятельно добавить фразы соответствующие модели в `settings.ini`, например:
 ``` ini
