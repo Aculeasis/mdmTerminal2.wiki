@@ -305,6 +305,7 @@ wait_resume = 5
 # Иначе, к первому попавшемуся плееру.
 lms_player = 
 
+
 [log]
 # Задает уровень логирования в файл. Возможные значения: debug, info, warn, error, crit.
 file_lvl = debug
