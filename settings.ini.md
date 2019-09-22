@@ -276,9 +276,11 @@ control = on
 # - mpd: Music Player Daemon (port 6600)
 # - lms: Logitech Media Server (port 9090)
 # - volumio2: Volumio2 (port 80)
+# - dlna: DLNA-совместимый рендер
 type = mpd
 
-# ip и порт сервера.
+# ip и порт сервера. Для dlna port не важен, а вместо ip можно задать "Friendly name"
+# и терминал найдет его после смены ip.
 ip = 127.0.0.1
 port = 6600
 
