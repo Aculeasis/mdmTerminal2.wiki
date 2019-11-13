@@ -339,9 +339,9 @@ apikeytts =
 apikeystt =
 
 # Если равно 2 используется новый API от Yandex.Cloud
-# Вместо старых ключей надо указывать <folderId>:<OAuth> (терминал сам получит IAM),
-# о том где их взять: https://cloud.yandex.ru/docs/speechkit/concepts/auth
-# https://cloud.yandex.ru/docs/iam/operations/iam-token/create
+# Для доступа используйте сервисный аккаунт с ролью не ниже editor
+# Используте секретный API-ключ (не идентификатор) в качестве ключей
+# См. https://cloud.yandex.ru/docs/iam/operations/api-key/create
 # Для работы с аудио используется opus, так что opus-tools должен быть установлен.
 api = 1
 
