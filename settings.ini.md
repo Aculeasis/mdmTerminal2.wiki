@@ -39,7 +39,7 @@ providertts = google
 # microsoft - нужен ключ, не тестировалось.
 # yandex - см. [yandex]
 # azure - MS Azure, см. [azure]
-# pocketsphinx-rest - "локальный провайдер". См. [pocketsphinx-rest]
+# pocketsphinx-rest, vosk-rest - "локальные провайдеры". См. соответствующие секции.
 providerstt = google
 
 # IP терминала, определяется автоматически при первом запуске.
@@ -450,6 +450,15 @@ speaker = anna
 
 # Адрес и порт сервера.
 server = http://127.0.0.1:8085
+
+
+[vosk-rest]
+# Обертка над vosk и kaldi запущенный в виде веб-сервиса.
+# https://github.com/Aculeasis/vosk-rest
+# Работает и распознает лучше чем pocketsphinx-rest, но ошибок все равно много.
+
+# Адрес и порт сервера.
+server = http://127.0.0.1:8086
 
 
 [cache]
