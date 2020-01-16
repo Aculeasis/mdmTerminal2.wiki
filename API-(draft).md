@@ -77,15 +77,15 @@
 - **notifications.list**: Возвращает список событий на которые подписан `notifier` и которые он присылает в качестве [уведомлений](callback).
 - **notifications.add:events**: Подписывает `notifier` на новые события, вернет список добавленных подписок. События разделяются запятыми или передаются списком в JSON (`notifications.add:a,b,c`, `{"method": "notifications.add" "params": ["a,b,c"]}`, `{"method": "notifications.add" "params": ["a", "b", "c"]}`).
 - **notifications.remove:events**: Отписывает `notifier` от событий, вернет список удаленных подписок. События разделяются запятыми или передаются списком в JSON. Событие `*` отменяет все подписки.
-- **get:key**: Возвращает значение в зависимости от `key` вместе с ним самим. Возможные значения `key` - volume, nvolume, mvolume, Например:
+- **get:key**: Возвращает значение в зависимости от `key` вместе с ним самим. Возможные значения `key` - volume, nvolume, mvolume, mstate, Например:
   ```
   -> get:volume
   <- volume:23
   ```
   С JSON-RPC можно запросить несколько значений:
   ```
-  -> {"method": "get", "params": ["volume", "nvolume", "mvolume"], "id": "test"}
-  <- {"result": {"volume": 15, "nvolume": 15, "mvolume": 100}, "id": "test"}
+  -> {"method": "get", "params": ["volume", "nvolume", "mvolume", "mstate"], "id": "test"}
+  <- {"result": {"volume": 15, "nvolume": 15, "mvolume": 100, "mstate": "pause"}, "id": "test"}
   ```
 
 #### remote_log
