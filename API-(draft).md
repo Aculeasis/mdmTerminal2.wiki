@@ -65,7 +65,7 @@
 
 ### Двухсторонний обмен
 - **get_map_settings**: Возвращает настройки по умолчанию с подробным описанием (большой json).
-- **remote_log(:raw)**: Подключит сокет к логгеру, см. [remote_log](#remote_log)
+- **remote_log(:raw|json|colored)**: Подключит сокет к логгеру, см. [remote_log](#remote_log)
 - **recv_model:filename**: Вернет [`<модель в json>`](#модель-в-json).
 - **list_models**: Вернет [`<список моделей в json>`](#список-моделей-в-json).
 - **ping(:data)**: Вернет `"result": "data"`, если `data` пустое вернет строку с unixtime (с ms после знака).
