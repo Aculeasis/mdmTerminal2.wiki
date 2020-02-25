@@ -16,6 +16,24 @@
 
 Также, при переключении используя JSON-RPC можно отказаться от получения уведомлений, они продолжат обрабатываться как обычно : `{"method": "upgrade duplex", "params": {"notify": false}, "id": "upgrade duplex"}`.
 
+## API
+Команды доступны только в JSON-RPC.
+
+- **subscribe**: Принимает список уведомлений на которые нужно подписаться, вернет `true` если хоть одна подписка была добавлена, доступны любые уведомления с канала `default`. Ко всем отправляемым уведомлениям будет добавляться префикс `notify.`, с параметрами всегда передается список `args` и мап `kwargs` (обычно присутствует только 1 значение в `args`). Примеры:
+  - Подписка:
+    ```
+    -> {"method":"subscribe","params":["backup","listener","volume","music_volume","music_status","talking","record","manual_backup","model_compile","sample_record","terminal_stop"],"id":"c02e693718ba1f98ee5498e751e7495d"}
+    <- {"result": true, "id": "c02e693718ba1f98ee5498e751e7495d"}
+    ```
+  - Уведомления:
+    ```
+    <- {"method": "notify.listener", "params": {"args": [false], "kwargs": {}}}
+    <- {"method": "notify.music_status", "params": {"args": ["play"], "kwargs": {}}}
+    <- {"method": "notify.music_volume", "params": {"args": [56], "kwargs": {}}}
+    <- {"method": "notify.backup", "params": {"args": ["ok"], "kwargs": {}}}
+    ```
+- **unsubscribe**: Отписывается от уведомлений, аналогично **subscribe**. Обычно это не нужно, т.к. подписки обнулятся автоматически при закрытии соединения.
+
 ## Переключение в duplex mode
 Требует [авторизацию](authorization).
 
