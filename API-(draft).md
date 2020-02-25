@@ -14,7 +14,7 @@
   - Ключ `jsonrpc` опущен.
   - В целях совместимости `params` состоящий из списка с одной строкой будет интерпретирован как одиночная команда, а `bool(params) == False` как пустая строка. Иначе `params` являющийся списком или словарем будет сериализирован в json. Некоторые команды способны принять чистый JSON-RPC (с list\dict в params).
   - `id` может быть чем угодно.
-  - Команды способные **корректно** принять чистый JSON-RPC: get, tts, ask, self.authorization.
+  - Команды способные **корректно** принять чистый JSON-RPC: get, tts, ask, authorization.self.
   - Команды способные принять **только** чистый JSON-RPC: test.record, test.play, test.delete, test.test, test.list.
 
 - Старый формат `command:<str_data>`. Терминал попытается ответить на нее в формате `command:<json>`, где **\<json>** - ответ в формате JSON-RPC без поля `id`.
@@ -72,7 +72,7 @@
 - **info(:cmd)**: Вернет [`<информацию о команде>`](#информация-о-команде) `cmd`.
 - **upgrade duplex**: Переключает сокет в [специальный режим](duplex-mode) для двухстороннего обмена сообщениями.
 - **authorization:<hash>**: [Авторизация](authorization), повышает привилегии текущего подключения.
-- **self.authorization**: Альтернативный способ авторизации, для внутренних нужд `{"method": "self.authorization", "params": {"token": "token", "owner": "owner"}}`.
+- **authorization.self**: Альтернативный способ авторизации, для внутренних нужд `{"method": "authorization.self", "params": {"token": "token", "owner": "owner"}}`.
 - **deauthorization**: Отменяет авторизацию для текущего подключения.
 - **call.plugin:\<json\>**: Вызывает метод активного плагина напрямую и возвращает результат вызова, не безопасно. Для работы нужно включить в настройках `[smarthome] unsafe_rpc = on`. Параметры в json:
   - **path**: Путь до метода, начинается с имени плагина а имена объектов разделяются точками. Например, путь вызова [Templates.cfg](https://github.com/Aculeasis/mdmt2-web-config/blob/master/main.py#L181) из [mdmt2-web-config](https://github.com/Aculeasis/mdmt2-web-config) будет `web-config._tpl.cfg`.
