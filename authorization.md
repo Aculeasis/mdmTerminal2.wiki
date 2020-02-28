@@ -42,7 +42,7 @@ hash_ = hashlib.sha512(token.encode()).hexdigest()
   Пример получения хеша на Dart:
   ``` dart
   String makeHash(String token, {int interval = 2}) {
-    final double timeTime = DateTime.now().toUtc().millisecondsSinceEpoch / 1000;
+    final timeTime = DateTime.now().toUtc().millisecondsSinceEpoch / 1000;
     final salt = (timeTime.roundToDouble() / interval).truncate();
     return '${sha512.convert(utf8.encode(token + salt.toString()))}';
   }
