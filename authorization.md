@@ -31,3 +31,19 @@ import hashlib
 token = 'secret token'
 hash_ = hashlib.sha512(token.encode()).hexdigest()
 ```
+
+## Альтенативные способы авторизации
+Методы доступны только в JSON-RPC.
+
+- **authorization.self**: Альтернативный способ авторизации, для внутренних нужд `{"method": "authorization.self", "params": {"token": "token", "owner": "owner"}}`.
+
+- **authorization.totp**: Перед хешированием токена добавляет к нему "соль" - Unix time поделенный на 2 и округленный до целого. Хеш будет постоянно меняться, но требует чтобы время на терминале и подключаемом устройстве точно совпадало. Также можно передать необязательный `timestamp`, он не участвует в хешировании но позволит узнать временную разницу: `{"method":"authorization.totp","params":{"hash":"3a2af9d519e51c5bff2e283f2a3d384c6ey0721cb1d715ef356508c57bf1544c498328c59f5670e4aeb6bda135497f4e310960a77f88a046d2bb4185498d941f","timestamp":1582885520.931},"id":"8a5559310b336bad7e139550b7f648ad"}`
+
+  Пример получения хеша на Dart:
+  ``` dart
+  String makeHash(String token, {int interval = 2}) {
+    final double timeTime = DateTime.now().toUtc().millisecondsSinceEpoch / 1000;
+    final salt = (timeTime.roundToDouble() / interval).truncate();
+    return '${sha512.convert(utf8.encode(token + salt.toString()))}';
+  }
+  ```
