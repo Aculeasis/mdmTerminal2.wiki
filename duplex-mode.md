@@ -52,10 +52,6 @@ outgoing_socket = tcp:127.0.0.1:7575
 # Используется для авторизации которая требуется для duplex mode.
 token = my token
 
-# Забейте любые значение, если хотите получать уведомления о событиях.
-object_name = any
-object_method = any
-
 # Нам он больше не нужен
 disable_http = on
 
