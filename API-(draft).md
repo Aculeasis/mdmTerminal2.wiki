@@ -80,7 +80,7 @@
 - **notifications.list**: Возвращает список событий на которые подписан `notifier` и которые он присылает в качестве [уведомлений](callback).
 - **notifications.add:events**: Подписывает `notifier` на новые события, вернет список добавленных подписок. События разделяются запятыми или передаются списком в JSON (`notifications.add:a,b,c`, `{"method": "notifications.add" "params": ["a,b,c"]}`, `{"method": "notifications.add" "params": ["a", "b", "c"]}`).
 - **notifications.remove:events**: Отписывает `notifier` от событий, вернет список удаленных подписок. События разделяются запятыми или передаются списком в JSON. Событие `*` отменяет все подписки.
-- **get:key**: Возвращает значение в зависимости от `key` вместе с ним самим. Возможные значения `key` - volume, nvolume, mvolume, mstate, Например:
+- **get:key**: Возвращает значение в зависимости от `key` вместе с ним самим. Возможные значения `key` - volume, nvolume, mvolume, mstate, listener. Например:
   ```
   -> get:volume
   <- volume:23
@@ -120,6 +120,7 @@
 ### <информация о команде>
  - **cmd**: Команда, если команда не была указана - список всех доступных команд.
  - **msg**: Описание команды.
+ - **flags**: Список флагов команды в `list<str>`. Отсутствует, если у команды нет флагов.
 
 # Использование API в MajorDoMo
 После установки [MDM VoiceAssistant](https://github.com/lanket/mdmPiTerminalModule/commit/4a8e06fcf02d322358837292f33bf9b4859084bf) можно отправлять любые команды терминалу используя `sendToMpt($command, $data, $target)`:
