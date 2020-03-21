@@ -33,3 +33,4 @@ AL: 192.168.0.1:7999
 
 ## Примеры
 - [Python 3](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/terminals_discovery.py)
+- [Dart](https://github.com/Aculeasis/mdmt2-config-android/blob/master/lib/src/upnp/finder.dart)
