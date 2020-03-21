@@ -7,9 +7,7 @@
 В этом режиме используется [Разделение строк через CRLF](API-(draft)#Протоколы-передачи-данных), а вся коммуникация идет через один сокет. 
 
 Особенности:
-- Одновременно только одно подключение может находится в **duplex mode** (входящее или исходящее). При переключении нового соединения в данный режим старое будет закрыто.
-- Можно подписываться на уведомления, включая `cmd` (то что передается на MJD как команда).
-- Сообщения которые обычно передаются через http, будут передаваться в виде уведомлений [JSON-RPC 2.0](#Notifications).
+- Можно подписываться на уведомления, включая `log` и `cmd` (то что передается на MJD как команда).
 - При исходящем подключении терминал выполнит команду `ping:<time>` (можно не отвечать).
 - Из **duplex mode** нельзя выйти не закрыв сокет. Но можно переключиться в режим мониторинга логов через `remote_log`.
 - Сокет не будет закрыт по тайм-ауту.
@@ -31,6 +29,7 @@
     <- {"method": "notify.music_volume", "params": {"args": [56], "kwargs": {}}}
     <- {"method": "notify.backup", "params": {"args": ["ok"], "kwargs": {}}}
     <- {"method": "notify.cmd", "params": {"args": [], "kwargs": {"qry": "включи свет"}}}
+    <- {"method": "notify.log", "params": {"args": [1584786230.796749, ["STT"], "Для распознавания используем google", 10], "kwargs": {}}}
     ```
 - **unsubscribe**: Отписывается от уведомлений, аналогично **subscribe**. Обычно это не нужно, т.к. подписки обнулятся автоматически при закрытии соединения.
 
@@ -62,5 +61,6 @@ disable_server = off
 ## Примеры
 - Сервер принимающий подключение от терминала: 
 [Python](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/server_tester.py),
-[Go](https://github.com/Aculeasis/mdmt2-server-tester).
-- [Клиент подключающийся к терминалу](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/tester.py) (команда `duplex`)
+[Go](https://github.com/Aculeasis/mdmt2-server-tester)
+- [Простой клиент подключающийся к терминалу](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/tester.py) (команда `duplex`)
+- [Клиент на `dart` (flutter) для android](https://github.com/Aculeasis/mdmt2-config-android/blob/master/lib/src/terminal/terminal_client.dart)
