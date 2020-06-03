@@ -9,6 +9,7 @@
 - [Управление светодиодами через GPIO](https://github.com/Flokss/mdmt2-gpio)
 - [Управление светодиодной лентой на чипах ws2812](https://github.com/Flokss/mdmt2-ws2812)
 - ["Watchdog", может помочь с перезапуском терминала если микрофон периодически отваливается](https://github.com/Aculeasis/mdmt2-twatchdog)
+- [Интеграция через MQTT (например для Home Assistant)](https://github.com/netman1ac/mdmt2-mqtt)
 
 # Документация
 - [Пример плагина с комментариями](https://github.com/Aculeasis/mdmt2-forismatic)
