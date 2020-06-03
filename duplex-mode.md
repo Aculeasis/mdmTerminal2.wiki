@@ -33,6 +33,12 @@
     ```
 - **unsubscribe**: Отписывается от уведомлений, аналогично **subscribe**. Обычно это не нужно, т.к. подписки обнулятся автоматически при закрытии соединения.
 
+- **events_list**: Возвращает список уведомлений которые в данный момент имеют подписчиков:
+  ```
+  <- {"method": "events_list", "params": [], "id": "events_list"}
+  -> {"result": ["speech_recognized_success", "stt_event", "cmd", "talking", "voice_activated", "music_status", "record", "log"], "id": "events_list"} 
+  ```
+
 ## Переключение в duplex mode
 Требует [авторизацию](authorization).
 
