@@ -17,7 +17,7 @@
 ## Установка.
 Если вы изначально планируете использовать Porcupine, то можно не устанавливать Snowboy и игнорировать его ошибки во время установки.
 
-Для переключения со Snowboy на Porcupine, нужно создать директорию `mdmTerminal2/src/porcupine/` и поместить туда 2 файла необходимые для его работы:
+Для переключения со Snowboy на Porcupine, нужно создать директорию `mdmTerminal2/src/detectors/porcupine/` и поместить туда 2 файла необходимые для его работы:
 - `libpv_porcupine.{so|dll|dylib}` из [Porcupine/lib/](https://github.com/Picovoice/Porcupine/tree/master/lib) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib)] соответствующий ос и архитектуре платформы.
 - `porcupine_params.pv` из [Porcupine/lib/common/](https://github.com/Picovoice/Porcupine/tree/master/lib/common) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib/common)].
 
@@ -27,7 +27,7 @@
 ```log
 2019-03-18 02:44:19,864 INFO CFG: Hotword detection: Porcupine
 ```
-Для возврата на Snowboy достаточно удалить любой из этих файлов или `mdmTerminal2/src/porcupine/` целиком.
+Для возврата на Snowboy достаточно удалить любой из этих файлов или `mdmTerminal2/src/detectors/porcupine/` целиком.
 
 ## Модели
 Готовые модели можно взять из [Porcupine/resources/keyword_files/](https://github.com/Picovoice/Porcupine/tree/master/resources/keyword_files) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/resources/keyword_files)]. Модели нужно выбирать в зависимости от платформы.
