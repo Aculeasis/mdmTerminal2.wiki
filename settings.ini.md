@@ -464,11 +464,12 @@ server = http://127.0.0.1:8085
 
 
 [vosk-rest]
-# Обертка над vosk и kaldi запущенный в виде веб-сервиса.
-# https://github.com/Aculeasis/vosk-rest
-# Работает и распознает лучше чем pocketsphinx-rest, но ошибок все равно много.
+# REST-обертка над vosk-api https://github.com/Aculeasis/vosk-rest
+# или оригинальный vosk-server https://alphacephei.com/vosk/server (x86_64, тяжелый).
 
 # Адрес и порт сервера.
+# Для работы с оригинальным vosk-server иcпользуйте ws:// адрес:
+# server = ws://127.0.0.1:2700
 server = http://127.0.0.1:8086
 
 
