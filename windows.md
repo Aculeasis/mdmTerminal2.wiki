@@ -8,7 +8,7 @@
   ``` bash
   python3 -m pip install SpeechRecognition==3.8.1
   python3 -m pip install gtts_token==1.1.3
-  python3 -m pip install gTTS==2.0.3
+  python3 -m pip install gTTS==2.1.1
   и так далее...
   ```
 - Установите [VLC](https://videolan.org/vlc/). `vlc.exe` должен быть доступен по следующим путям, иначе терминал не сможет воспроизводить аудио: `C:\Program Files\VideoLAN\VLC\vlc.exe` или `C:\Program Files (x86)\VideoLAN\VLC\vlc.exe`.
