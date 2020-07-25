@@ -30,7 +30,7 @@
 Для возврата на Snowboy достаточно удалить любой из этих файлов или `mdmTerminal2/src/detectors/porcupine/` целиком.
 
 ## Модели
-Готовые модели можно взять из [Porcupine/resources/keyword_files/](https://github.com/Picovoice/Porcupine/tree/master/resources/keyword_files) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/resources/keyword_files)]. Модели нужно выбирать в зависимости от платформы.
+Готовые модели можно взять из [Porcupine/resources/keyword_files/](https://github.com/Picovoice/Porcupine/tree/master/resources/keyword_files) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/resources/keyword_files)]. Модели нужно выбирать в зависимости от платформы и версии porcupine.
 
 Если вы выбрали `porcupine_tiny_params.pv`, то нужно использовать модели `_tiny.ppn` и наоборот. `Tiny` и `Standart` не совместимы между собой.
 Модели `Standart` под некоторые платформы можно создать с помощью [Porcupine Optimizer](https://github.com/Picovoice/Porcupine/tree/master/tools/optimizer) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/tools/optimizer)].
