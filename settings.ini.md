@@ -359,12 +359,14 @@ apikeystt =
 # Используте секретный API-ключ (не идентификатор) в качестве ключей
 # См. https://cloud.yandex.ru/docs/iam/operations/api-key/create
 # Для работы с аудио используется opus, так что opus-tools должен быть установлен.
+# Если равно 3 использует демоверсию Yandex.Cloud без ключей, возможно это работает.
 api = 1
 
 # Эмоциональная окраска голоса. Доступно: good, neutral, evil.
 emotion = good
 
 # Голос. Женские: jane, oksana, alyss, omazh. Мужские: zahar, ermil.
+# Для api = 2 или 3 доступны премиальные голоса: alena и filipp.
 speaker = alyss
 
 # Скорость (темп) речи. От 0.1 до 3.0, 1.0 - средняя скорость человеческой речи.
