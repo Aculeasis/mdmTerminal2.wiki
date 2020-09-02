@@ -10,6 +10,9 @@
 - [Управление светодиодной лентой на чипах ws2812](https://github.com/Flokss/mdmt2-ws2812)
 - ["Watchdog", может помочь с перезапуском терминала если микрофон периодически отваливается](https://github.com/Aculeasis/mdmt2-twatchdog)
 - [Интеграция через MQTT (например для Home Assistant)](https://github.com/netman1ac/mdmt2-mqtt)
+- [Интеграция с Dialogflow](https://github.com/Aculeasis/mdmt2-dialogflow)
+- [Странные детекторы ключевых слов работающие через сторонние сервисы](https://github.com/Aculeasis/mdmt2-streams-hwd)
 
+Найти плагины через топик - [mdmterminal2-plugin](https://github.com/topics/mdmterminal2-plugin)
 # Документация
 - [Пример плагина с комментариями](https://github.com/Aculeasis/mdmt2-forismatic)
