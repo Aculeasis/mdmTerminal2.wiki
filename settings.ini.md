@@ -204,6 +204,7 @@ ip =
 # Поддерживается proto - tcp, tls, ws и wss (TCP, TLS, WebSocket и WebSocketSecure).
 # outgoing_socket = tcp:127.0.0.1:7575
 # Несовместимо с MajorDoMo.
+# Подробнее https://github.com/Aculeasis/mdmTerminal2/wiki/duplex-mode
 outgoing_socket = 
 
 # Используется для авторизации входящих\исходящих соединений.
