@@ -58,7 +58,6 @@ password = <pass>
 - **STT pocketsphinx-rest**: `pocketsphinx-rest`.
 - **STT wit.ai**: `wit.ai`.
 - **STT microsoft**: `microsoft`.
-- **Получение токена для TTS google**: `google_token`, `google_tts`, `google`.
 - **Получение ключа для yandex**: `yandex_token`, `yandex`.
 - **Компиляция ключевых фраз**: `snowboy`.
 - **Авторизация на Azure**: `azure_token`, `azure`.
