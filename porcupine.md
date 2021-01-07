@@ -17,6 +17,8 @@
 ## Установка.
 Если вы изначально планируете использовать Porcupine, то можно не устанавливать Snowboy и игнорировать его ошибки во время установки.
 
+Можно явно задать детектор в настройках (`[listener] detector`), но если он не задан то это не требуется.
+
 Для переключения со Snowboy на Porcupine, нужно создать директорию `mdmTerminal2/src/detectors/porcupine/` и поместить туда 2 файла необходимые для его работы:
 - `libpv_porcupine.{so|dll|dylib}` из [Porcupine/lib/](https://github.com/Picovoice/Porcupine/tree/master/lib) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib)] соответствующий ос и архитектуре платформы.
 - `porcupine_params.pv` из [Porcupine/lib/common/](https://github.com/Picovoice/Porcupine/tree/master/lib/common) [[1.5](https://github.com/Picovoice/Porcupine/tree/v1.5/lib/common)].
