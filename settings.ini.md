@@ -265,6 +265,10 @@ async_notify = on
 
 
 [snowboy]
+# Можно использовать локальный сервер для компиляции моделей, все равно API помер.
+# см https://github.com/Aculeasis/mdmTerminal2/wiki/snowboy-die
+url = https://snowboy.kitt.ai/api/v1/train/
+
 # Если включено сноубой не будет компилировать модель если хоть один из образцов отличается
 # по звучанию. Позволяет избежать создания плохих моделей.
 clear_models = off
