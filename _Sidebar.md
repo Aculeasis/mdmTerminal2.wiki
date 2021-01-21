@@ -5,7 +5,7 @@
   - [Proxy](proxy)
   - [Phrases](phrases.json)
 - **Extra**
-  - [Snowboy](snowboy-die)
+  - [Snowboy](snowboy)
   - [Porcupine](porcupine)
   - [Windows](windows)
 - **API**
