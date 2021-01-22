@@ -19,7 +19,7 @@
 ```
 [models]
 computer.umdl = computer
-jarvis.umdl = jarvis| джарвис
+jarvis.umdl = jarvis | джарвис
 ```
 
 Поменяйте настройки [в зависимости от выбранных моделей](https://github.com/Kitt-AI/snowboy#pretrained-universal-models). ApplyFrontend это `[noise_suppression] snowboy_apply_frontend`, SetSensitivity - `[settings] sensitivity`.
