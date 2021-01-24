@@ -10,7 +10,7 @@
 ### Сборка на старых системах
 Для сборки нужен swig 3.0.10 и выше, если у вас старый swig и вы получаете ошибку `ImportError: No module named '_snowboydetect'` т.к. snowboy не собирается
 <details>
-<summary>обновите swig</summary>
+<summary>Обновите swig:</summary>
 
 ```bash
 sudo apt update
