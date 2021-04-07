@@ -69,4 +69,4 @@ disable_server = off
 [Python](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/server_tester.py),
 [Go](https://github.com/Aculeasis/mdmt2-server-tester) (устарели)
 - [Простой клиент подключающийся к терминалу](https://github.com/Aculeasis/mdmTerminal2/blob/master/scripts/tester.py) (команда `duplex`)
-- [Клиент на `dart` (flutter) для android](https://github.com/Aculeasis/mdmt2-config-android/blob/master/lib/src/terminal/terminal_client.dart)
+- [Клиент на `dart` (flutter) для android](https://github.com/Aculeasis/mdmt2-config-android)
